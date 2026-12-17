@@ -1,0 +1,7 @@
+* text=auto
+*.cmd text eol=crlf
+*.woff2 binary
+*.js text eol=lf
+*.mjs text eol=lf
+*.jsx text eol=lf
+*.svg text eol=lf
